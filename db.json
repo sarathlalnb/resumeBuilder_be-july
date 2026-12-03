@@ -1,0 +1,57 @@
+{
+  "resumeDatas": [
+    {
+      "fullName": "sarath lal",
+      "location": "kochi",
+      "jobRole": "Full Stack Developer",
+      "email": "sarath@luminar",
+      "contactNumber": "9876543211",
+      "linkedinLink": "linkedinlink.com",
+      "githubLink": "githublink.com",
+      "degree": "abc ",
+      "university": "abc college",
+      "yog": "2029",
+      "skills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "REST APIs",
+        "Git",
+        "Deployment"
+      ],
+      "summary": "Full stack developer with hands-on experience in developing end-to-end web applications using both frontend and backend technologies. Adept at building scalable systems and delivering high-quality solutions.",
+      "id": 11
+    },
+    {
+      "fullName": "arjun",
+      "location": "khkh",
+      "jobRole": "Business Analyst",
+      "email": "gug",
+      "contactNumber": "7868",
+      "linkedinLink": "jhgjh",
+      "githubLink": "gjk",
+      "degree": "bjhg",
+      "university": "jhgjh",
+      "yog": "gfh",
+      "skills": [
+        "Requirement Gathering",
+        "Business Process Analysis",
+        "Data Analysis",
+        "Stakeholder Communication",
+        "Documentation",
+        "Process Improvement",
+        "SQL",
+        "Agile Methodology",
+        "Problem Solving",
+        "Reporting",
+        "ada"
+      ],
+      "summary": "Business analyst experienced in analyzing business processes, gathering requirements, and providing data-driven insights to support strategic decision-making.",
+      "id": 3
+    }
+  ]
+}
